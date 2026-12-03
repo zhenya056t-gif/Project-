@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>เที่ยวบ้านเรา</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <p class="site-name">เที่ยวบ้านเรา</p>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="places.html">ที่เที่ยว</a></li>
+            <li><a href="food.html">อาหาร</a></li>
+            <li><a href="plan.html">วางแผนเที่ยว</a></li>
+            <li><a href="travel.html">ข้อมูลการเดินทาง</a></li>
+            <li><a href="login.html" class="login-btn">เข้าสู่ระบบ</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <h2 style="text-align:center;">
+        สถานที่ท่องเที่ยวสวย ๆ ของจังหวัดประจวบคีรีขันธ์
+    </h2>
+
+    <!-- ภาพสไลด์หน้าแรก -->
+    <div class="slider">
+        <div class="slides">
+            <img src="images/KLM.jpg" alt="สถานที่ท่องเที่ยว 1">
+            <img src="images/sapanpla.jpg" alt="สถานที่ท่องเที่ยว 2">
+            <img src="images/kaow.jpg" alt="เขาช่องกระจก">
+            <img src="images/aomanow.jpg" alt="อ่าวมะนาว">
+            <img src="images/33.jpg" alt="แผนที่ท่องเที่ยว">
+        </div>
+    </div>
+
+    <!-- จุดเปลี่ยนภาพ -->
+    <div class="dots">
+        <span onclick="showSlide(0)"></span>
+        <span onclick="showSlide(1)"></span>
+        <span onclick="showSlide(2)"></span>
+        <span onclick="showSlide(3)"></span>
+        <span onclick="showSlide(4)"></span>
+    </div>
+
+    <p>
+        ชวนเดินตลาด ชิมอาหารพื้นถิ่น และพักชมวิวในชุมชน
+    </p>
+
+    <!-- กล่องเริ่มต้นวางแผนเที่ยว -->
+    <section class="welcome-card">
+
+        <h2>เริ่มจากจุดที่คุณสนใจ</h2>
+
+        <p>
+            เลือกสถานที่ที่อยากไป แล้วจัดเส้นทางให้เหมาะกับเวลาของคุณ
+        </p>
+
+        <a href="places.html" class="travel-button">
+            วางแผนเที่ยวเลย
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        นางสาว เพชรรัตน์ คำแก้วไทร สทด.1/169319100014|ใบงานฝึกปฏิบัติวิชาการสร้างเว็บไซต์ทางธุรกิจ
+    </p>
+</footer>
+
+<script>
+let slideIndex = 0;
+
+function showSlide(index) {
+    slideIndex = index;
+
+    document.querySelector(".slides").style.transform =
+        `translateX(-${index * 100}%)`;
+
+    document.querySelectorAll(".dots span").forEach((dot, i) => {
+        dot.classList.toggle("active", i === index);
+    });
+}
+
+setInterval(() => {
+    slideIndex = (slideIndex + 1) % 5;
+    showSlide(slideIndex);
+}, 3000);
+
+showSlide(0);
+</script>
+
+</body>
+</html>

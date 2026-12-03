@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เข้าสู่ระบบ | เที่ยวบ้านเรา</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .login-container {
+            max-width: 450px;
+            margin: 50px auto;
+            padding: 35px;
+            background-color: #fff8e8;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .login-container h2 {
+            text-align: center;
+            color: #663366;
+            margin-bottom: 10px;
+        }
+
+        .login-container p {
+            text-align: center;
+            color: #555;
+        }
+
+        .login-container label {
+            display: block;
+            margin-top: 18px;
+            margin-bottom: 7px;
+            color: #663366;
+            font-weight: bold;
+        }
+
+        .login-container input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        .login-container button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 25px;
+            background-color: #cc875d;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        .login-container button:hover {
+            background-color: #ad6943;
+        }
+
+        .back-home {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #663366;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ส่วนหัวเว็บไซต์ -->
+    <header>
+        <h1>เที่ยวบ้านเรา</h1>
+
+        <nav>
+            <a href="index.html">หน้าแรก</a>
+            <a href="places.html">ที่เที่ยว</a>
+            <a href="food.html">อาหาร</a>
+            <a href="plan.html">วางแผนเที่ยว</a>
+            <a href="travel.html">ข้อมูลการเดินทาง</a>
+            <a href="login.html">เข้าสู่ระบบ</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- แบบฟอร์มเข้าสู่ระบบ -->
+        <section class="login-container">
+
+            <h2>เข้าสู่ระบบ</h2>
+
+            <p>ยินดีต้อนรับเข้าสู่เว็บไซต์เที่ยวบ้านเรา</p>
+
+            <form onsubmit="return loginDemo()">
+
+                <label for="username">ชื่อผู้ใช้</label>
+                <input type="text"
+                       id="username"
+                       placeholder="กรอกชื่อผู้ใช้"
+                       required>
+
+                <label for="password">รหัสผ่าน</label>
+                <input type="password"
+                       id="password"
+                       placeholder="กรอกรหัสผ่าน"
+                       required>
+
+                <button type="submit">เข้าสู่ระบบ</button>
+
+            </form>
+
+            <a href="index.html" class="back-home">
+                กลับหน้าหลัก
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- ส่วนท้ายเว็บไซต์ -->
+    <footer>
+        <p>
+            นางสาว เพชรรัตน์ คำแก้วไทร สทด.1/1 69319100014
+            ใบงานฝึกปฏิบัติวิชาการสร้างเว็บไซต์ทางธุรกิจ
+        </p>
+    </footer>
+
+    <script>
+        function loginDemo() {
+            alert("นี่คือหน้าเข้าสู่ระบบตัวอย่าง ยังไม่ได้เชื่อมต่อระบบสมาชิก");
+            return false;
+        }
+    </script>
+
+</body>
+</html>
